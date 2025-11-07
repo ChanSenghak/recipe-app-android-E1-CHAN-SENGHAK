@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Receipt Finder App</string>
+    <string name="discover_delicious_meals">Discover Delicious Meals</string>
+    <string name="explore_description">Explore thousands of recipes from around the world. Find your next favorite dish</string>
+    <string name="save_your_favorites">Save Your Favorites</string>
+    <string name="keep_track_recipes">Keep track of recipes you love. Build your personal collection of go-to meals.</string>
+    <string name="search_and_filter">Search &amp; Filter</string>
+    <string name="find_meals">Easily find meals by category, area, or ingredients. Your perfect recipe is just a tap away.</string>
+    <string name="skip">Skip</string>
+    <string name="random_suggest">Random Suggestion</string>
+</resources>
