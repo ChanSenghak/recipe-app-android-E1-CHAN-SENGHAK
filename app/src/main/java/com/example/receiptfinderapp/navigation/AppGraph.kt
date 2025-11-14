@@ -1,12 +1,13 @@
 package com.example.receiptfinderapp.navigation
 
-import DetailScreen
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+// FIX: Changed bare import to fully qualified import
+import com.example.receiptfinderapp.ui.screen.detail.DetailScreen
 import com.example.receiptfinderapp.ui.screen.dashboard.DashboardScreen
 import com.example.receiptfinderapp.ui.screen.dashboard.explore.ExploreScreen
 import com.example.receiptfinderapp.ui.screen.dashboard.favorite.FavoriteScreen
